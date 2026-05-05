@@ -1,0 +1,22 @@
+# Lambda build artifacts
+lambda.zip
+*.zip
+
+# Certificates — never commit real certs
+*.pem
+*.crt
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Claude Code internal
+.claude/
